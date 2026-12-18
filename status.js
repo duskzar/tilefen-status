@@ -71,7 +71,7 @@ function draw(data) {
   $("outages").replaceChildren(...items);
   $("no-outages").hidden = items.length > 0;
 
-  $("checked").textContent = `Checked about every 5 minutes. Last saved ${time.format(new Date(data.savedAt))}.`;
+  $("checked").textContent = `Checked about every 5 minutes. Last saved ${time.format(new Date(data.savedAt))}`;
 }
 
 async function load() {
