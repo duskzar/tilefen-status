@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tilefen status</title>
+  <meta name="description" content="Whether Tilefen's game server and website are working, and past outages.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <h1><a href="https://tilefen.com/">Tilefen</a> status</h1>
+      <a class="back" href="https://tilefen.com/">Play Tilefen</a>
+    </header>
+
+    <section class="now" id="now" aria-live="polite">
+      <span class="dot" id="now-dot"></span>
+      <span id="now-text">Loading…</span>
+    </section>
+
+    <section class="parts" id="parts"></section>
+
+    <section>
+      <h2>Last 90 days</h2>
+      <div class="days" id="days" role="img" aria-label="One bar per day: green working, yellow short outage, red long outage"></div>
+      <div class="days-legend"><span>90 days ago</span><span>Today</span></div>
+    </section>
+
+    <section>
+      <h2>Past problems</h2>
+      <ul class="outages" id="outages"></ul>
+      <p class="quiet" id="no-outages" hidden>None so far.</p>
+    </section>
+
+    <footer class="quiet" id="checked"></footer>
+  </main>
+  <script src="status.js"></script>
+</body>
+</html>

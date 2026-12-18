@@ -1,0 +1,48 @@
+/* Tilefen's look (the game's web/style.css): near-black, Roboto, grey text, the
+   green dot of the admin page. */
+:root {
+  --font-ui: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bg-page: #050505; --bg-panel: #060606;
+  --line: #181818; --line-strong: #232323;
+  --text: #e6e6e6; --text-dim: #a8a8a8; --text-faint: #8a8a8a;
+  --up: #4caf72; --down: #ff7b6b; --warn: #e0c060;
+  --fs-title: 1.8rem; --fs-body: 0.9rem; --fs-small: 0.8rem;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg-page); color: var(--text); font: var(--fs-body)/1.5 var(--font-ui); }
+a { color: inherit; }
+.page { max-width: 760px; margin: 0 auto; padding: 48px 24px; min-height: 100svh; display: flex; flex-direction: column; gap: 32px; }
+.top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: var(--fs-title); font-weight: 600; }
+h1 a { text-decoration: none; }
+h2 { margin: 0 0 12px; font-size: var(--fs-body); font-weight: 500; color: var(--text-dim); }
+.back { color: var(--text-dim); font-size: var(--fs-small); text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.back:hover { color: var(--text); }
+.quiet { color: var(--text-faint); font-size: var(--fs-small); }
+
+.now { display: flex; align-items: center; gap: 12px; padding: 20px; font-size: 1.1rem; font-weight: 500;
+  border: 1px solid var(--line-strong); border-radius: 6px; background: var(--bg-panel); }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--text-faint); flex: none; }
+.now.is-up .dot { background: var(--up); box-shadow: 0 0 8px 1px rgba(76, 175, 114, 0.45); }
+.now.is-down { border-color: var(--down); }
+.now.is-down .dot { background: var(--down); box-shadow: 0 0 8px 1px rgba(255, 123, 107, 0.5); }
+
+.parts { display: grid; gap: 8px; }
+.part { display: flex; justify-content: space-between; padding: 12px 16px; border: 1px solid var(--line); border-radius: 6px; }
+.part-state { color: var(--up); }
+.part.is-down .part-state { color: var(--down); }
+
+.days { display: flex; gap: 2px; height: 34px; }
+.bar { flex: 1; border-radius: 2px; background: var(--up); opacity: 0.8; }
+.bar:hover { opacity: 1; }
+.bar.yellow { background: var(--warn); }
+.bar.red { background: var(--down); }
+.bar.none { background: var(--line-strong); }
+.days-legend { display: flex; justify-content: space-between; margin-top: 6px; color: var(--text-faint); font-size: var(--fs-small); }
+
+.outages { list-style: none; margin: 0; padding: 0; }
+.outages li { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.outage-what { color: var(--text); }
+footer { margin-top: auto; }
+@media (max-width: 520px) { .page { padding: 28px 16px; } }
