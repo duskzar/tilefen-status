@@ -1,12 +1,11 @@
 {
  "since": 1797576763037,
- "savedAt": 1798583947543,
+ "savedAt": 1798586073650,
  "parts": {
   "game": {
    "name": "Game server",
-   "up": true,
-   "since": 1797576763037,
-   "version": "82429d6"
+   "up": false,
+   "since": 1798586073650
   },
   "site": {
    "name": "Website",
@@ -14,6 +13,13 @@
    "since": 1797576763037
   }
  },
- "outages": [],
- "checkedAt": 1798583947543
+ "outages": [
+  {
+   "part": "game",
+   "start": 1798586073650,
+   "end": null,
+   "why": "HTTP 503"
+  }
+ ],
+ "checkedAt": 1798586073650
 }
