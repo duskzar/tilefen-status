@@ -1,6 +1,6 @@
 {
  "since": 1797576763037,
- "savedAt": 1798579451462,
+ "savedAt": 1798583947543,
  "parts": {
   "game": {
    "name": "Game server",
@@ -15,5 +15,5 @@
   }
  },
  "outages": [],
- "checkedAt": 1798579451462
+ "checkedAt": 1798583947543
 }
