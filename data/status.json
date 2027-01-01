@@ -1,6 +1,6 @@
 {
  "since": 1797576763037,
- "savedAt": 1798760303869,
+ "savedAt": 1798766745969,
  "parts": {
   "game": {
    "name": "Game server",
@@ -22,5 +22,5 @@
    "why": "HTTP 503"
   }
  ],
- "checkedAt": 1798760303869
+ "checkedAt": 1798766745969
 }
